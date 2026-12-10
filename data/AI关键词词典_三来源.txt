@@ -1,0 +1,106 @@
+
+一、口径
+-----------------------------------------------
+1.  AI、A.I.、LLM、NPU、NLP、GRU、LSTM、SVM、RNN、CNN等代码中的大小写敏感缩写不计入这85个长词条。
+2. 词条来自中文权威期刊《管理世界》姚加权等（2024）文章、WIPO词典和英文核心期刊 Chen & Srinivasan文章
+
+二、来源一：《管理世界》姚加权等（2024）（41词）
+------------------------------------------------
+来源说明：姚加权等运用Word2Vec的Skip-gram模型，以52个种子词为基础，在2007—2018年中国上市公司年报和专利文本中进行语义扩展，清洗后形成73词人工智能词典。
+
+1. artificial intelligence
+2. augmented reality
+3. autonomous driving
+4. biometric identification
+5. computer vision
+6. convolutional neural network
+7. data mining
+8. deep learning
+9. distributed computing
+10. driverless
+11. edge computing
+12. facial recognition
+13. feature extraction
+14. feature recognition
+15. intelligent advisory
+16. intelligent agriculture
+17. intelligent banking
+18. intelligent customer service
+19. intelligent education
+20. intelligent government
+21. intelligent healthcare
+22. intelligent insurance
+23. intelligent retail
+24. intelligent supervision
+25. intelligent transport
+26. intelligent voice
+27. knowledge graph
+28. machine learning
+29. natural language processing
+30. neural network
+31. pattern recognition
+32. recurrent neural network
+33. robotic process automation
+34. smart environmental protection
+35. smart sensors
+36. speech recognition
+37. speech synthesis
+38. support vector machine
+39. virtual reality
+40. voiceprint recognition
+41. wearable products
+
+
+三、来源二：WIPO人工智能词表及PATENTSCOPE功能应用词（30词）
+---------------------------------------------------------
+来源说明：主要参考WIPO《Technology Trends 2019: Artificial Intelligence》中的核心人工智能技术词，以及WIPO PATENTSCOPE中的人工智能功能和应用词。
+
+1. autonomous system
+2. autonomous vehicle
+3. bayesian network
+4. chatbot
+5. expert system
+6. fingerprint recognition
+7. genetic algorithm
+8. hidden markov model
+9. image recognition
+10. information extraction
+11. iris recognition
+12. machine translation
+13. multi-agent system
+14. object detection
+15. object recognition
+16. predictive analytics
+17. question answering
+18. recommendation system
+19. recommender system
+20. reinforcement learning
+21. semi-supervised learning
+22. sentiment analysis
+23. supervised learning
+24. swarm intelligence
+25. text generation
+26. text mining
+27. transfer learning
+28. unmanned
+29. unsupervised learning
+30. voice recognition
+
+
+四、来源三：Chen & Srinivasan（14词）
+-----------------------------------------------------
+
+1. computational intelligence
+2. decision model
+3. decision tree
+4. learning algorithm
+5. learning model
+6. multilayer perceptron
+7. natural language generation
+8. predictive model
+9. random forest
+10. robotics
+11. scene understanding
+12. semi-supervised training
+13. supervised training
+14. unsupervised training
