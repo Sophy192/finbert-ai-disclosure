@@ -104,10 +104,6 @@
 | 字段 | 含义 |
 |---|---|
 | `Predicted_Label` | 预测标签：1为象征性，2为实质性 |
-| `Predicted_Class` | 预测类别的文字说明 |
-| `Probability_Symbolic` | 被预测为象征性披露的概率 |
-| `Probability_Substantive` | 被预测为实质性披露的概率 |
-| `Confidence` | 最终预测类别对应的概率 |
 
 ## 企业年度指标
 
@@ -170,7 +166,6 @@ finbert-ai-disclosure/
     └── 企业AI披露结果与趋势
 ```
 
-模型权重文件体积较大，可以使用Git LFS或Hugging Face保存，不建议作为普通Git文件上传。
 
 ## 使用方法
 
@@ -180,34 +175,10 @@ finbert-ai-disclosure/
 pip install pandas openpyxl numpy torch transformers scikit-learn
 ```
 
-### 评估最终模型
+### 调用模型预测候选AI句子
 
-```bash
-python 05_evaluate.py
-```
+在“model”文件夹下存放了模型所在位置，可以向我申请对模型进行调用
 
-评估脚本将输出：
-
-- 模型评价指标
-- 分类报告
-- 混淆矩阵
-- 测试集逐句预测结果
-
-### 预测候选AI句子
-
-```bash
-python 06_predict.py "候选AI句子文件.xlsx"
-```
-
-输入文件必须包含`AI_Sentence`字段。
-
-### 构建企业年度指标
-
-```bash
-python 07_build_index.py "候选AI句子文件_predicted.xlsx"
-```
-
-脚本将生成企业年度指标表和年度汇总表。
 
 ## 项目局限
 
